@@ -1,0 +1,42 @@
+def medical_chatbot():
+    print("===== Medical Assistant Chat Bot =====")
+    print("Type 'bye' to exit\n")
+
+    while True:
+        user = input("You: ").lower()
+
+        if user in ["hi", "hello"]:
+            print("Bot: Hello! Welcome to Medical Assistant Chat Bot.")
+
+        elif "fever" in user:
+            print("Bot: Fever may be caused by infection. Drink water and take proper rest.")
+
+        elif "cold" in user or "cough" in user:
+            print("Bot: For cold and cough, stay warm and drink hot fluids.")
+
+        elif "headache" in user:
+            print("Bot: Headaches can happen due to stress or lack of sleep.")
+
+        elif "stomach pain" in user:
+            print("Bot: Avoid oily food and drink plenty of water.")
+
+        elif "doctor" in user:
+            print("Bot: Please consult a doctor for proper medical advice.")
+
+        elif "medicine" in user:
+            print("Bot: Only take medicines prescribed by a doctor.")
+
+        elif "emergency" in user:
+            print("Bot: Please call emergency medical services immediately.")
+
+        elif "covid" in user:
+            print("Bot: Wear a mask, maintain distance, and consult a doctor if symptoms increase.")
+
+        elif "bye" in user:
+            print("Bot: Stay healthy. Goodbye!")
+            break
+
+        else:
+            print("Bot: Sorry, I can only answer basic medical questions.")
+
+medical_chatbot()

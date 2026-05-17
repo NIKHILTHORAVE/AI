@@ -1,0 +1,42 @@
+from collections import deque
+
+def dfs(graph, vertex, visited):
+    visited.add(vertex)
+    print(vertex, end=" ")
+
+    for neighbour in graph[vertex]:
+        if neighbour not in visited:
+            dfs(graph, neighbour, visited)
+
+def bfs(graph, start):
+    visited = set()
+    queue = deque([start])
+
+    visited.add(start)
+
+    while queue:
+        vertex = queue.popleft()
+        print(vertex, end=" ")
+
+        for neighbour in graph[vertex]:
+            if neighbour not in visited:
+                visited.add(neighbour)
+                queue.append(neighbour)
+
+graph = {}
+
+n = int(input("Enter number of vertices: "))
+
+for i in range(n):
+    vertex = input("Enter vertex: ")
+    neighbours = input(f"Enter neighbours of {vertex} separated by space: ").split()
+    graph[vertex] = neighbours
+
+start = input("Enter starting vertex: ")
+
+print("\nDepth First Search (DFS):")
+visited = set()
+dfs(graph, start, visited)
+
+print("\n\nBreadth First Search (BFS):")
+bfs(graph, start)

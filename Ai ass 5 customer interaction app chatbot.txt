@@ -1,0 +1,39 @@
+def tuition_bot():
+    print("===== Tuition Chat Bot =====")
+    print("Type 'bye' to exit\n")
+
+    while True:
+        user = input("You: ").lower()
+
+        if user in ["hi", "hello"]:
+            print("Bot: Hello! Welcome to Smart Tuition Classes.")
+
+        elif "course" in user:
+            print("Bot: We provide Math, Science, English, and Computer classes.")
+
+        elif "timing" in user or "time" in user:
+            print("Bot: Classes are from 4 PM to 8 PM, Monday to Saturday.")
+
+        elif "fees" in user or "fee" in user:
+            print("Bot: Fees start from 1500 rupees per month.")
+
+        elif "teacher" in user:
+            print("Bot: We have experienced teachers for all subjects.")
+
+        elif "location" in user or "address" in user:
+            print("Bot: Our tuition center is near City Market.")
+
+        elif "contact" in user or "phone" in user:
+            print("Bot: You can contact us at 9876543210.")
+
+        elif "admission" in user:
+            print("Bot: Admissions are open for all classes.")
+
+        elif "bye" in user:
+            print("Bot: Thank you for visiting Smart Tuition Classes.")
+            break
+
+        else:
+            print("Bot: Sorry, please ask about courses, fees, timings, or admissions.")
+
+tuition_bot()
